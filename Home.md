@@ -1,3 +1,4 @@
 |                                                                                                 | username                                                       | intro                               |
 --------------------------------------------------------------------------------------------------|----------------------------------------------------------------|---------------------------------------------------|
- <img src="https://avatars.githubusercontent.com/changhiskhan"         height="50px" title="Chang She"/>           | [`@changhiskhan`](https://github.com/changhiskhan)                 |        |
+ <img src="https://avatars.githubusercontent.com/changhiskhan"         height="50px" title="Chang She"/>           | [`@changhiskhan`](https://github.com/changhiskhan)                 |   @Tubi     |
+| [`@eddyxu`](https://github.com/eddyxu) |  | @Cruise Automation	|
