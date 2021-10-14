@@ -1,4 +1,5 @@
 |                                                                                                 | username                                                       | intro                               |
 --------------------------------------------------------------------------------------------------|----------------------------------------------------------------|---------------------------------------------------|
- <img src="https://avatars.githubusercontent.com/changhiskhan"         height="50px" title="Chang She"/>           | [`@changhiskhan`](https://github.com/changhiskhan)                 |   @Tubi     |
-| [`@eddyxu`](https://github.com/eddyxu) |  | @Cruise Automation	|
+ <img src="https://avatars.githubusercontent.com/changhiskhan"         height="50px" title="Chang She"/>           | [`@changhiskhan`](https://github.com/changhiskhan)                 |   @Tubi TV, Top Pandas Contributor   |
+| [`@eddyxu`](https://github.com/eddyxu) |  | @Cruise Automation, Hadoop PMC	|
+| [`@da-tubi`](https://github.com/da-tubi) | @Tubi TV, Apache Spark Contributor | 
